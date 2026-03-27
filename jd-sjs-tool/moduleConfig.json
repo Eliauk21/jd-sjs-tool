@@ -1,0 +1,14 @@
+[
+  {
+    "name": "会员卡模块",
+    "fileName": "member-card.zip",
+    "img": "https://example.com/image1.png",
+    "isMemberCard": true
+  },
+  {
+    "name": "橱窗模块",
+    "fileName": "showcase.zip",
+    "img": "https://example.com/image2.png",
+    "isMemberCard": false
+  }
+]

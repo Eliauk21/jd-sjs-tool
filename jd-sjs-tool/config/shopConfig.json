@@ -1,0 +1,12 @@
+[
+  {
+    "shopId": "10001",
+    "shopName": "示例店铺 A",
+    "templateId": ""
+  },
+  {
+    "shopId": "10002",
+    "shopName": "示例店铺 B",
+    "templateId": ""
+  }
+]
